@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Tue, 27 Oct 2026 14:14:31 -0500</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 10:56:10 -0600</lastBuildDate>
 		
 			<atom:link href="https://wy-cs.info/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -796,6 +796,13 @@
 				<pubDate>Fri, 15 Mar 2024 11:52:29 -0500</pubDate>
 				<guid>https://wy-cs.info/ai/parsing/exercises/18-op-fncall/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;http://regextutorials.com/excercise.html?Replace%20operators%20with%20function%20calls&#34;&gt;Original source&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Replace addition operator a + b with Add(a, b), but not when the&#xA;variables are known to be ints.&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;int c = a+b;&#xA;var average = (a1 + a2)/2&#xA;sum(foo, bar, x) = foo(x) + bar(x)&#xA;var dotProduct(v1, v2) = v1.x*v2.x + v1.y*v2.y&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Desired result:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;int c = a+b;&#xA;var average = (Add(a1, a2))/2&#xA;sum(foo, bar, x) = Add(foo(x), bar(x))&#xA;var dotProduct(v1, v2) = Add(v1.x*v2.x, v1.y*v2.y)&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+			</item>
+			<item>
+				<title>Strings 2</title>
+				<link>https://wy-cs.info/intermediate-cs/ch09/strings-2/</link>
+				<pubDate>Tue, 01 Dec 2026 10:56:10 -0600</pubDate>
+				<guid>https://wy-cs.info/intermediate-cs/ch09/strings-2/</guid>
+				<description>&lt;p&gt;Write each of these functions. Add at least one new check-expect of&#xA;your own for each problem.&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Given a word with at least 3 letters, the &lt;code&gt;tletter&lt;/code&gt; function gives&#xA;the third letter.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt; (check-expect (tletter &amp;quot;zebra&amp;quot;) &amp;quot;b&amp;quot;)&#xA; (check-expect (tletter &amp;quot;stripe&amp;quot;) &amp;quot;r&amp;quot;)&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;The &lt;code&gt;wordshow&lt;/code&gt; function makes an image of a given string in 48&#xA;point black font.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt; (wordshow &amp;quot;Chicken&amp;quot;) =&amp;gt;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;&lt;img src=&#34;wordshow.png&#34; alt=&#34;Image of the word Chicken&#34;&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;The &lt;code&gt;winning-score : number -&amp;gt; image&lt;/code&gt; function takes in a number &lt;code&gt;score&lt;/code&gt;&#xA;and puts out an image the the following in 48 point black font.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>02 Message</title>
@@ -3302,13 +3309,6 @@
 				<pubDate>Fri, 18 Oct 2024 13:21:29 -0500</pubDate>
 				<guid>https://wy-cs.info/nand/ch06/110-instructions-1/</guid>
 				<description>&lt;p&gt;Potentially useful functions:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;string-contains?&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;string-split&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;substring&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;string-replace&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;code&gt;string-append&lt;/code&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Optional:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Package: &lt;a href=&#34;https://docs.racket-lang.org/match-string/index.html&#34;&gt;match-string&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;goal&#34;&gt;Goal&lt;/h2&gt;&#xA;&lt;p&gt;We want to be break a instruction string into three separate pieces:&#xA;the destination, the operation, and the jump/comparison.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Destination: the register(s) where the result goes.&lt;/li&gt;&#xA;&lt;li&gt;Operation: the computation performed by the ALU, like &lt;code&gt;A+1&lt;/code&gt; or&#xA;&lt;code&gt;M&amp;amp;D&lt;/code&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Jump comparison: &lt;code&gt;JMP&lt;/code&gt;, &lt;code&gt;JLE&lt;/code&gt; etc.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Your end goal is to take in an instruction string and produce a list&#xA;of strings with three components: &lt;code&gt;(list destination operation jump)&lt;/code&gt;.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Structs and Match</title>
-				<link>https://wy-cs.info/nand/racket/struct-match/</link>
-				<pubDate>Mon, 07 Oct 2024 22:02:55 -0500</pubDate>
-				<guid>https://wy-cs.info/nand/racket/struct-match/</guid>
-				<description>&lt;p&gt;Structures hold a fixed number of different kinds of items.&#xA;Each &lt;em&gt;field&lt;/em&gt; is always holding the same kind of object. (Conceptually;&#xA;in fact there are no rules enforced by ordinary Racket.)&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;(struct amazing (name year specialization) #:transparent)&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;&lt;strong&gt;Remember&lt;/strong&gt;: you have to declare structures &lt;code&gt;#:transparent&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;The biggest consequence of &lt;code&gt;#:transparent&lt;/code&gt; is that two structures with&#xA;identical fields are considered &lt;code&gt;equal?&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;mini-project&#34;&gt;Mini-project&lt;/h2&gt;&#xA;&lt;p&gt;Build a symbol table with update operations. (TBA DETAILS)&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>4. Assembler WS 1</title>

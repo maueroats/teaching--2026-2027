@@ -25,7 +25,7 @@
 (struct three-d (x y z) #:transparent) (define demo (three-d 5 12 13)) Accessing the fields of a structure is done by the function structname-fieldname. For example, (three-d-y demo) is 12.">
 	<meta itemprop="datePublished" content="2024-10-21T11:41:48-05:00">
 	<meta itemprop="dateModified" content="2024-10-21T20:51:44-05:00">
-	<meta itemprop="wordCount" content="215">
+	<meta itemprop="wordCount" content="214">
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="Structures">
 	<meta name="twitter:description" content="The “proper” way of making structures is to use the struct special form. Always use the #:transparent option. The “constructor” is the same name as the structure. (In #lang racket, the default is not to use the make-* form.)
@@ -303,10 +303,6 @@
     <input type="checkbox" id="m-nandracketoverview-check"/>
     <label for="m-nandracketoverview-check"><a href="/nand/racket/overview/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandracketoverview"><span class="">Overview</span></a></label>
     
-  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandracketstruct-match-li">
-    <input type="checkbox" id="m-nandracketstruct-match-check"/>
-    <label for="m-nandracketstruct-match-check"><a href="/nand/racket/struct-match/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandracketstruct-match"><span class="">Structs and Match</span></a></label>
-    
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandrackettesting-li">
     <input type="checkbox" id="m-nandrackettesting-check"/>
     <label for="m-nandrackettesting-check"><a href="/nand/racket/testing/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandrackettesting"><span class="">Testing</span></a></label>
@@ -379,7 +375,7 @@ use the <code>make-*</code> form.)</p>
 </code></pre>
 <p>Accessing the fields of a structure is done by the function
 <code>structname-fieldname</code>. For example, <code>(three-d-y demo)</code> is 12.</p>
-<p>Ordered pairs are called <code>posn</code> and can be used by <code>(require lang/posn)</code>. They</p>
+<p>Ordered pairs are called <code>posn</code> and can be used by <code>(require lang/posn)</code>.</p>
 <ol>
 <li>
 <p>Give two undesirable consequences of not using <code>#:transparent</code>.</p>

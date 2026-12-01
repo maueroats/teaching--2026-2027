@@ -1561,7 +1561,7 @@ coordinate system.</p>
 <pre><code> upperleft :: Rect -&gt; Point
  upperleft r = (0,0)
  check_upperleft = [
-   upperleft (Rect (-6,3) (-2,4)) == (-6,3),
+   upperleft (Rect (-6,3) (-2,4)) == (-6,4),
    upperleft (Rect (9,1) (4,8)) == (4,8),
    upperleft (Rect (9,8) (4,1)) == (4,8),
    upperleft (Rect (-6,-7) (-4,3)) == (-6,3)
@@ -1600,9 +1600,9 @@ coordinate system.</p>
 except the <code>lastPt</code> is <code>DidNot</code>.</p>
 </li>
 <li>
-<p>Write a function <code>score</code> to determine how many dots are contained
+<p>Write a function <code>scoreDots</code> to determine how many dots are contained
 in a given rectangle. On the boundary counts as in.</p>
-<pre><code> score :: [Point] -&gt; Rect -&gt; Int
+<pre><code> scoreDots :: [Point] -&gt; Rect -&gt; Int
 </code></pre>
 </li>
 <li>

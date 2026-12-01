@@ -1,17 +1,17 @@
 <!doctype html>
 <html itemscope itemtype="http://schema.org/WebPage" lang="en" class="no-js">
-  <head>
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex, nofollow">
 
 <title>Structs and Match | WY CS</title>
 <meta name="description" content="Structures hold a fixed number of different kinds of items. Each field is always holding the same kind of object. (Conceptually; in fact there are no rules enforced by ordinary Racket.)
 (struct amazing (name year specialization) #:transparent) Remember: you have to declare structures #:transparent.
 The biggest consequence of #:transparent is that two structures with identical fields are considered equal?.
 Mini-project Build a symbol table with update operations. (TBA DETAILS)">
-<meta property="og:url" content="https://wy-cs.info/nand/racket/struct-match/">
+<meta property="og:url" content="http://localhost:1313/nand/racket/struct-match/">
 	<meta property="og:site_name" content="WY CS">
 	<meta property="og:title" content="Structs and Match">
 	<meta property="og:description" content="Structures hold a fixed number of different kinds of items. Each field is always holding the same kind of object. (Conceptually; in fact there are no rules enforced by ordinary Racket.)
@@ -38,8 +38,7 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
 (struct amazing (name year specialization) #:transparent) Remember: you have to declare structures #:transparent.
 The biggest consequence of #:transparent is that two structures with identical fields are considered equal?.
 Mini-project Build a symbol table with update operations. (TBA DETAILS)">
-<link rel="preload" href="/scss/main.min.eeeedc64fb39f4e38b1bc678bf51d902b7c50e4960f69cac1b7193f97fb467a2.css" as="style" integrity="sha256-7u7cZPs59OOLG8Z4v1HZArfFDklg9pysG3GT&#43;X&#43;0Z6I=" crossorigin="anonymous">
-<link href="/scss/main.min.eeeedc64fb39f4e38b1bc678bf51d902b7c50e4960f69cac1b7193f97fb467a2.css" rel="stylesheet" integrity="sha256-7u7cZPs59OOLG8Z4v1HZArfFDklg9pysG3GT&#43;X&#43;0Z6I=" crossorigin="anonymous">
+<link href="/scss/main.css" rel="stylesheet">
 <script
   src="https://code.jquery.com/jquery-3.7.1.min.js"
   integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
@@ -117,16 +116,31 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
     
   </li>
     </ul>
-  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch02-li">
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-nandch02-li">
     <input type="checkbox" id="m-nandch02-check"/>
     <label for="m-nandch02-check"><a href="/nand/ch02/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-nandch02"><span class="">2. Arithmetic</span></a></label>
     
+    <ul class="ul-2 foldable">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch02project-li">
+    <input type="checkbox" id="m-nandch02project-check"/>
+    <label for="m-nandch02project-check"><a href="/nand/ch02/project/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch02project"><span class="">2.Project</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch02test-2026-li">
+    <input type="checkbox" id="m-nandch02test-2026-check"/>
+    <label for="m-nandch02test-2026-check"><a href="/nand/ch02/test-2026/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch02test-2026"><span class="">Nand 02 Test 2026</span></a></label>
+    
+  </li>
+    </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-nandch03-li">
     <input type="checkbox" id="m-nandch03-check"/>
     <label for="m-nandch03-check"><a href="/nand/ch03/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-nandch03"><span class="">3. Memory</span></a></label>
     
     <ul class="ul-2 foldable">
-      <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch03review-questions-li">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch03test-li">
+    <input type="checkbox" id="m-nandch03test-check"/>
+    <label for="m-nandch03test-check"><a href="/nand/ch03/test/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch03test"><span class="">3. Test</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch03review-questions-li">
     <input type="checkbox" id="m-nandch03review-questions-check"/>
     <label for="m-nandch03review-questions-check"><a href="/nand/ch03/review-questions/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch03review-questions"><span class="">3. Review Questions</span></a></label>
     
@@ -140,6 +154,10 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
       <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch04summary-li">
     <input type="checkbox" id="m-nandch04summary-check"/>
     <label for="m-nandch04summary-check"><a href="/nand/ch04/summary/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch04summary"><span class="">Summary</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch04quiz-1-li">
+    <input type="checkbox" id="m-nandch04quiz-1-check"/>
+    <label for="m-nandch04quiz-1-check"><a href="/nand/ch04/quiz-1/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch04quiz-1"><span class="">4. Quiz 1</span></a></label>
     
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-nandch04examples-li">
     <input type="checkbox" id="m-nandch04examples-check"/>
@@ -170,6 +188,10 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
       <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch05writing-checks-li">
     <input type="checkbox" id="m-nandch05writing-checks-check"/>
     <label for="m-nandch05writing-checks-check"><a href="/nand/ch05/writing-checks/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch05writing-checks"><span class="">Writing Checks</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch05ch05-test-a-2026-li">
+    <input type="checkbox" id="m-nandch05ch05-test-a-2026-check"/>
+    <label for="m-nandch05ch05-test-a-2026-check"><a href="/nand/ch05/ch05-test-a-2026/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch05ch05-test-a-2026"><span class="">Nand 04 Test A 2026</span></a></label>
     
   </li>
     </ul>
@@ -244,6 +266,10 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
     <input type="checkbox" id="m-nandch08pro-tips-check"/>
     <label for="m-nandch08pro-tips-check"><a href="/nand/ch08/pro-tips/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch08pro-tips"><span class="">Pro Tips</span></a></label>
     
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch08notes-li">
+    <input type="checkbox" id="m-nandch08notes-check"/>
+    <label for="m-nandch08notes-check"><a href="/nand/ch08/notes/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch08notes"><span class="">Notes (DRAFT)</span></a></label>
+    
   </li>
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-nandch09-li">
@@ -259,6 +285,10 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
     <input type="checkbox" id="m-nandch09checkpoint-b-check"/>
     <label for="m-nandch09checkpoint-b-check"><a href="/nand/ch09/checkpoint-b/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch09checkpoint-b"><span class="">Checkpoint B</span></a></label>
     
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch09checkpoint-c-li">
+    <input type="checkbox" id="m-nandch09checkpoint-c-check"/>
+    <label for="m-nandch09checkpoint-c-check"><a href="/nand/ch09/checkpoint-c/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch09checkpoint-c"><span class="">Checkpoint C</span></a></label>
+    
   </li>
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-nandch10-li">
@@ -266,7 +296,11 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
     <label for="m-nandch10-check"><a href="/nand/ch10/" class="align-left ps-0  td-sidebar-link td-sidebar-link__section" id="m-nandch10"><span class="">10. Compiler I</span></a></label>
     
     <ul class="ul-2 foldable">
-      <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch10rubric-li">
+      <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch10fsm-lexer-li">
+    <input type="checkbox" id="m-nandch10fsm-lexer-check"/>
+    <label for="m-nandch10fsm-lexer-check"><a href="/nand/ch10/fsm-lexer/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch10fsm-lexer"><span class="">FSM Lexer</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch10rubric-li">
     <input type="checkbox" id="m-nandch10rubric-check"/>
     <label for="m-nandch10rubric-check"><a href="/nand/ch10/rubric/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch10rubric"><span class="">Rubric</span></a></label>
     
@@ -289,6 +323,10 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
     <input type="checkbox" id="m-nandch11symbols-2-check"/>
     <label for="m-nandch11symbols-2-check"><a href="/nand/ch11/symbols-2/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch11symbols-2"><span class="">11. Symbols II</span></a></label>
     
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandch11code-patterns-li">
+    <input type="checkbox" id="m-nandch11code-patterns-check"/>
+    <label for="m-nandch11code-patterns-check"><a href="/nand/ch11/code-patterns/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandch11code-patterns"><span class="">Code Patterns</span></a></label>
+    
   </li>
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child" id="m-nandblog-li">
@@ -300,6 +338,10 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
     <input type="checkbox" id="m-nandblogguidelines-check"/>
     <label for="m-nandblogguidelines-check"><a href="/nand/blog/guidelines/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandblogguidelines"><span class="">Guidelines</span></a></label>
     
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandblog08a-vm-ii-li">
+    <input type="checkbox" id="m-nandblog08a-vm-ii-check"/>
+    <label for="m-nandblog08a-vm-ii-check"><a href="/nand/blog/08a-vm-ii/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandblog08a-vm-ii"><span class="">8. VM II Reflection</span></a></label>
+    
   </li>
     </ul>
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section with-child active-path" id="m-nandracket-li">
@@ -310,6 +352,10 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
       <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandracketoverview-li">
     <input type="checkbox" id="m-nandracketoverview-check"/>
     <label for="m-nandracketoverview-check"><a href="/nand/racket/overview/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandracketoverview"><span class="">Overview</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandrackettopics-li">
+    <input type="checkbox" id="m-nandrackettopics-check"/>
+    <label for="m-nandrackettopics-check"><a href="/nand/racket/topics/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandrackettopics"><span class="">Topics</span></a></label>
     
   </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child active-path" id="m-nandracketstruct-match-li">
     <input type="checkbox" id="m-nandracketstruct-match-check" checked/>
@@ -329,6 +375,26 @@ Mini-project Build a symbol table with update operations. (TBA DETAILS)">
       <li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandreview01-li">
     <input type="checkbox" id="m-nandreview01-check"/>
     <label for="m-nandreview01-check"><a href="/nand/review/01/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandreview01"><span class="">01</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandreview01-solutions-li">
+    <input type="checkbox" id="m-nandreview01-solutions-check"/>
+    <label for="m-nandreview01-solutions-check"><a href="/nand/review/01-solutions/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandreview01-solutions"><span class="">01 Solutions</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandreview02-li">
+    <input type="checkbox" id="m-nandreview02-check"/>
+    <label for="m-nandreview02-check"><a href="/nand/review/02/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandreview02"><span class="">02 Questions</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandreview02-solutions-li">
+    <input type="checkbox" id="m-nandreview02-solutions-check"/>
+    <label for="m-nandreview02-solutions-check"><a href="/nand/review/02-solutions/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandreview02-solutions"><span class="">02 Solutions</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandreview03-li">
+    <input type="checkbox" id="m-nandreview03-check"/>
+    <label for="m-nandreview03-check"><a href="/nand/review/03/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandreview03"><span class="">03 Questions</span></a></label>
+    
+  </li><li class="td-sidebar-nav__section-title td-sidebar-nav__section without-child" id="m-nandreview03-solutions-li">
+    <input type="checkbox" id="m-nandreview03-solutions-check"/>
+    <label for="m-nandreview03-solutions-check"><a href="/nand/review/03-solutions/" class="align-left ps-0  td-sidebar-link td-sidebar-link__page" id="m-nandreview03-solutions"><span class="">03 Solutions</span></a></label>
     
   </li>
     </ul>
@@ -448,8 +514,8 @@ identical fields are considered <code>equal?</code>.</p>
   </div>
 </footer>
     </div>
-    <script src="/js/main.min.3a17a1fed21558df40aca7bbea92edd96fb2e0d67192de232127fec768765485.js" integrity="sha256-Oheh/tIVWN9ArKe76pLt2W&#43;y4NZxkt4jISf&#43;x2h2VIU=" crossorigin="anonymous"></script>
-<script defer src="/js/click-to-copy.min.decf3b53d8827d840369f490775626e2a5200e150a733f78f0081c126426cbbf.js" integrity="sha256-3s87U9iCfYQDafSQd1Ym4qUgDhUKcz948AgcEmQmy78=" crossorigin="anonymous"></script>
+    <script src="/js/main.js"></script>
+<script defer src="/js/click-to-copy.js" crossorigin="anonymous"></script>
 <script src='/js/tabpane-persist.js'></script>
 
   </body>
